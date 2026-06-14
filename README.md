@@ -24,7 +24,7 @@ To manage food inventory efficiently, receive AI-powered meal recommendations, a
 7. Benefits Achieved
 
 ## Lucidchart Shareable Link
-[Paste your Lucidchart User Journey Map link here]
+[Lucidchart User Journey Map](https://github.com/harshshrii-2000/User-Journey-Map-AI-Fridge/blob/main/User_Journey_Map.png?raw=true)
 
 ## Student Details
 - **Name**: Harshit Shrivastav
